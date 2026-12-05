@@ -1,0 +1,6 @@
+{
+  "name": "OnDoc",
+  "description": "OnDoc - スラッシュリーディング & 音読管理 PWAアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
